@@ -50,7 +50,7 @@ setInterval(() => {
 }, 15 * 1000);
 const SERVER_URL = 'https://s0urce.io';
 const MY_PLAYER_ID = '69bfe7652baa455bee3c111a';
-const CONNECT_SID = 's%3Aei68C1yBHPOhOXYEYv3Xp67BqxrUDyr-.jqRuIUwyn5sFxiN%2B2TqiWRxmNXFuYKV4R576%2Fw%2Fa%2B%2F4';
+const CONNECT_SID = 's%3AH2fR1QgClGCLwGMYb3gwHZ4jksZ32Fu3.aIJDQvp0S9YwSSDWzLQ3VhjUV6J%2Fd4tVEMa3OugBkPo';
 let sended = 0;
 let accepted = null;
 let confirmed = null;
